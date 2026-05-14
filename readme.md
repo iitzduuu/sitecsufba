@@ -23,14 +23,14 @@ git clone https://github.com/iitzduuu/sitecsufba
 
 2. Copie a pasta do projeto para o diretório do XAMPP:
 ```
-C:\xampp\htdocs\sitecs\
+C:\xampp\htdocs\sitecsufba\
 ```
 
 3. Abra o XAMPP e inicie o **Apache**
 
 4. Acesse no navegador:
 ```
-http://localhost/sitecs/
+http://localhost/sitecsufba/
 ```
 
 ## Estrutura do projeto
